@@ -12,14 +12,17 @@ BTOOLS is an open software available for WINDOWS and LINUX, which generates tran
 - Ethereum transaction (via WEB APIs);
 - Crypto Currency SmartCard scripts for key generation and transaction signature.
 
-This software, allows a user to electronically sign documents. It first allows the user to generate a private/public key pair (the user signature) and to store the private key on a smartcard’s secure element, for use in the next step, which is the document signature.
+# Using BTOOLS dor electronic signature
+
+The BTOOLS software, allows a user to electronically sign documents. It first allows the user to generate a private/public key pair (the user signature) and to store the private key on a smartcard’s secure element, for use in the next step, which is the document signature.
+
 The Ethertrust company (www.ethertrust.com) can provide the smartcard.
 
 The user needs a smartcard reader connected to his/her computer. To sign a document, the user selects the document to be signed and the location of his private key. The software then creates a hash of the selected document and encrypts the hash with the user private key.
 
 To verify the authenticity of the signed document, a user will need to compare the hash of the signed document with a hash of the original document. In order to do this, the verifier needs to decrypt the hash with the user public key, and compare the hashes.
 
-**About the Crypto Currency Smartcard**
+# About the Crypto Currency Smartcard
 
 The Crypto Currency smartcard application (CCSC) has three PINs, administrator, user, and user2. The default values are 8 zeros (3030303030303030) for administrator and 4 zeros (30303030) for user and user2.
 
