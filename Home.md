@@ -12,7 +12,7 @@ BTOOLS is an open software available for WINDOWS and LINUX, which generates tran
 - Ethereum transaction (via WEB APIs);
 - Crypto Currency SmartCard scripts for key generation and transaction signature.
 
-# Using BTOOLS dor electronic signature
+# Using BTOOLS for electronic signature
 
 The BTOOLS software, allows a user to electronically sign documents. It first allows the user to generate a private/public key pair (the user signature) and to store the private key on a smartcard’s secure element, for use in the next step, which is the document signature.
 
@@ -30,7 +30,7 @@ It is able to generate or to import elliptic curve keys (up to 8), used for the 
 
 A Read/Write non volatile memory, protected by a dedicated PIN (User2), is available for the storage of any sensitive information.
 
-The main commands are the following:
+**The main commands are the following:**
 - Clear Key Pair
 - Init Curve
 - Generate Key Pair
@@ -39,5 +39,10 @@ The main commands are the following:
 - Set Key Parameter
 - SignECDSA
 
+# Ethereum transaction example
+
 ![ethtrans](https://github.com/purien/btools/blob/master/ethtrans.jpg)
 
+# Bitcoin transaction example
+
+![Bitcoin transaction](https://github.com/purien/btools/blob/master/btctrans.jpg)
